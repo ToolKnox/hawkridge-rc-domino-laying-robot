@@ -1,0 +1,7 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/RC-Arduino-Domino-Layer-With-Bluetooth-App-Control/ by DIY Machines (Lewis).
+Covers the article text, the attached STL files and the author photos/diagrams.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+Same files on Thingiverse (https://www.thingiverse.com/thing:4694940): Creative Commons - Attribution - Non-Commercial - Share Alike.
+Thingiverse-only files used: MainBody-Arduino+HM10Lid.STL (file 9068673), Wheel1.STL (GitHub only).
+Code: https://github.com/DIY-Machines/RC-Domino-Machine-V1 @ 07bbcf6b87be30a15ec51d330b0cb0a6f5a26cb4 - Apache License 2.0 (source/upstream/github/LICENSE).

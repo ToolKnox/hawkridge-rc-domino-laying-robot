@@ -1,0 +1,36 @@
+{
+ "kind": "github",
+ "repo": "DIY-Machines/RC-Domino-Machine-V1",
+ "commit": "07bbcf6b87be30a15ec51d330b0cb0a6f5a26cb4",
+ "url": "https://github.com/DIY-Machines/RC-Domino-Machine-V1/tree/07bbcf6b87be30a15ec51d330b0cb0a6f5a26cb4",
+ "mirror_dir": "source/upstream/github",
+ "license": "Apache-2.0 (LICENSE file at commit; GitHub API license apache-2.0)",
+ "files": [
+  {
+   "path": "DominoMachine_V3.ino",
+   "mode": "100644",
+   "bytes": 15417,
+   "git_blob_sha": "7e147f2cf5501e13c07525b7a9f96b1f79e13fec",
+   "sha256": "5c48265a18364be6445a769361eae4423a6f244a2ad54961c58a9c49525f4216",
+   "hawkridge_modified": {
+    "sha256": "fbc407e7505531c8496bb08efc222e61fdc9fb1454f21d6a5203c68350c2142e",
+    "change": "Blynk Legacy auth token literal (32 chars) -> author placeholder text \"put auth token here\" + comment (original sha256 = sha256 field)"
+   }
+  },
+  {
+   "path": "LICENSE",
+   "mode": "100644",
+   "bytes": 11357,
+   "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+   "path": "README.md",
+   "mode": "100644",
+   "bytes": 3107,
+   "git_blob_sha": "1ecaaa13f7934c21ed560913599e400c9a0a3c58",
+   "sha256": "fed5f1abeb3f32d6508d354f5adfc7ffbc2a03320ddc79b41010fefbad197156"
+  }
+ ],
+ "excluded_from_mirror": []
+}
