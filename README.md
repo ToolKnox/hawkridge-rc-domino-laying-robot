@@ -340,6 +340,8 @@ list and all replies are in `firmware/README.md`.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-rc-domino-laying-robot/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=rc-domino-laying-robot)
 - [Bill of Material (PDF)](docs/RC%20Domino%20Laying%20Robot%20with%20Arduino%20and%20Bluetooth%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/RC%20Domino%20Laying%20Robot%20with%20Arduino%20and%20Bluetooth%20-%20Build%20Guide.pdf)
 
